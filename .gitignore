@@ -1,0 +1,12 @@
+# NetBeans private and build directories
+/build/
+/nbproject/private/
+/dist/
+/nbproject/Makefile-genesis.properties
+
+# Compiled Java class files
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
